@@ -1,0 +1,1 @@
+![](https://media.licdn.com/media/gcrc/dms/image/C5612AQF7k6neWU0ogw/article-cover_image-shrink_423_752/0?e=2121364800&v=alpha&t=4Y0pXlm1G9VdDfSsvts6OFm7GzkyqytyCGiMwuuRpUM)
